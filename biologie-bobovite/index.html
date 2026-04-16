@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bobovité (Fabaceae) - Interaktivní Prezentace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        
+        <div class="controls">
+            <button id="voice-btn" class="control-btn" aria-label="Hlasový doprovod">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                </svg>
+            </button>
+            <button id="fullscreen-btn" class="control-btn" aria-label="Celoobrazovkový režim">
+                <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path></svg>
+            </button>
+        </div>
+
+        <div class="navigation-dots" id="dots">
+            <!-- Vygenerováno pomocí JS -->
+        </div>
+
+        <!-- Šipky pro navigaci pro případ klikání -->
+        <button class="nav-arrow left-arrow" id="prev-btn" aria-label="Předchozí" disabled>
+            <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <button class="nav-arrow right-arrow" id="next-btn" aria-label="Další">
+            <svg viewBox="0 0 24 24" width="36" height="36" stroke="currentColor" stroke-width="2" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+
+        <div class="slides-wrapper" id="slides-wrapper">
+            
+            <!-- Slide 1: Titulní Strana -->
+            <section class="slide active">
+                <div class="slide-background" style="background-image: url('assets/fabaceae_intro_1775802088900.png')"></div>
+                <div class="slide-content intro-slide" style="justify-content: center; align-items: center;">
+                    <h1 class="main-title" style="font-size: 6rem; margin-bottom: 20px;">Bobovité <span class="latin-name" style="font-size: 0.35em;">(Fabaceae)</span></h1>
+                    <h3 style="text-align: center; color: var(--gold); font-family: 'Inter', sans-serif; font-weight: 400; font-size: 2rem;">Vypracovali: Jan Votoček a Kryštof Pavelka</h3>
+                    <p class="instruction-text" style="position: absolute; bottom: 50px; margin: 0;">Pro procházení prezentace použijte <strong>šipky na klávesnici</strong>, postranní tlačítka, nebo kolečko myši.</p>
+                </div>
+            </section>
+
+            <!-- Slide 2: Znaky čeledi -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/fabaceae_intro_1775802088900.png')"></div>
+                <div class="slide-content intro-slide">
+                    <h2 class="plant-title" style="text-align: center; margin-bottom: 30px;">Znaky čeledi</h2>
+                    <div class="glass-panel main-panel" style="max-height: 85vh; overflow-y: auto;">
+                        <p class="intro-description">Vítejte v interaktivním muzeu jedné z nejvýznamnějších čeledí rostlin.</p>
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <h3>Motýlovitý květ</h3>
+                                <p>Květ vzhledem připomíná motýla. Skládá se z <strong>pavézy</strong> (horní velký lístek lákající hmyz), dvou postranních <strong>křídel</strong> a ze srostlého <strong>člunku</strong>. Ve člunku se schovávají tyčinky a pestík chráněné před nepřízní vlivů.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>Plod Lusk</h3>
+                                <p>Charakteristický suchý plod, který po dozrání obvykle puká nadvakrát. Uvnitř se nacházejí cenná semena (luštěniny), která v sobě nesou vysoký obsah pro člověka velmi důležitých bílkovin.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>Přírodní hnojivo v kořenech</h3>
+                                <p>Rostliny tvoří dokonalou symbiózu s hlízkovitými bakteriemi (rod <em>Rhizobium</em>) žijícími na kořenech. Ty umí jako jedny z mála vázat volný dusík ze vzduchu, čímž půdu přirozeně hnojí a obohacují.</p>
+                            </div>
+                            <div class="feature-card">
+                                <h3>Složené listy a úponky</h3>
+                                <p>Listy bývají obvykle <strong>složené</strong> (zpeřené či trojčetné). Pro popínavé druhy teto čeledi (například hrách) je typické, že se koncové lístky přeměňují v <strong>úponky</strong>, kterými se rostlina inteligentně zachytává opory.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <!-- Slide 4: Hrách setý -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/peas_plant_1775802103874.png')"></div>
+                <div class="slide-content split-layout">
+                    <div class="info-side">
+                        <h2 class="plant-title">Hrách setý <span class="latin-name">(Pisum sativum)</span></h2>
+                        <div class="badges">
+                            <span class="badge">Bylina</span>
+                            <span class="badge">Jednoletá</span>
+                        </div>
+                        
+                        <div class="glass-panel details-panel">
+                            <ul class="data-list">
+                                <li><strong>Výška:</strong> 15–200 cm (podle odrůdy, obvykle popínavá lodyha s úponky)</li>
+                                <li><strong>Výskyt (prostředí):</strong> Mírné podnebí. Vyžaduje slunné stanoviště a oporu, propustnou půdu. Nesnáší těžké zamokřené půdy.</li>
+                                <li><strong>Květy:</strong> Motýlovité, většinou čistě bílé (u krmných odrůd fialové). Kvete na jaře a v létě (květen – červenec).</li>
+                                <li><strong>Plod:</strong> Lusk obsahující kulatá zelená nebo žlutá semena.</li>
+                            </ul>
+                            
+                            <!-- Interaktivní zóna pro Zápis a Zajímavost -->
+                            <div class="interactive-zones">
+                                <div class="flip-card notebook-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-green">Zápis do sešitu: Využití</div>
+                                        <div class="flip-card-back">
+                                            <strong>Druh zeleniny a luštěniny</strong><br>
+                                            Konzumují se nezralá i zralá semena. Mají <strong>nízký glykemický index</strong>, obsahují bílkoviny, vlákninu, vitamíny (B, C) a minerály (draslík). Konzumujeme pro podporu růstu svalů a dobré trávení.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flip-card fun-fact-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-gold">Zajímavost</div>
+                                        <div class="flip-card-back">
+                                            Víte, že na vlastnotečně pěstovaném hrachu v Brně objevil <strong>Johann Gregor Mendel</strong> 
+                                            v 19. století základní zákony genetiky a dědičnosti? Sledoval, jak se barva a tvar semen přenáší na potomstvo.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-side">
+                        <img src="assets/peas_plant_1775802103874.png" alt="Hrách setý" class="featured-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 3: Fazol obecný -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/beans_plant_1775802120910.png')"></div>
+                <div class="slide-content split-layout reversed">
+                    <div class="info-side">
+                        <h2 class="plant-title">Fazol obecný <span class="latin-name">(Phaseolus vulgaris)</span></h2>
+                        <div class="badges">
+                            <span class="badge">Bylina</span>
+                            <span class="badge">Jednoletá</span>
+                        </div>
+                        
+                        <div class="glass-panel details-panel">
+                            <ul class="data-list">
+                                <li><strong>Výška:</strong> Keříčkové formy (30–60 cm), pnoucí odrůdy dorůstají až 3 metrů.</li>
+                                <li><strong>Výskyt (prostředí):</strong> Původem z tropické Ameriky. Je teplomilná rostlina citlivá na mráz. Vyžaduje chráněná slunná stanoviště a na živiny bohatou (humózní) půdu.</li>
+                                <li><strong>Květy:</strong> Motýlovité květy vyrůstající v řídkých hroznech. Barva kolísá od bílé přes nažloutlou, růžovou k fialové. Kvete v létě (červen – srpen).</li>
+                                <li><strong>Plod:</strong> Dlouhý lusk (až desítky cm), pěstuje se v masitých nepukavých i klasických varintách.</li>
+                            </ul>
+                            
+                            <div class="interactive-zones">
+                                <div class="flip-card notebook-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-green">Zápis do sešitu: Využití</div>
+                                        <div class="flip-card-back">
+                                            <strong>Zelenina (lusky) a luštěnina (semena)</strong><br>
+                                            <span style="color:var(--danger)">Cokoliv v syrovém stavu je mírně jedovaté!</span> Musí se vařit (obsahuje toxin fasin). Dodává fosfor, železo, vápník a vitamíny řady B.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flip-card fun-fact-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-gold">Zajímavost</div>
+                                        <div class="flip-card-back">
+                                            Indiáni v Americe pěstovali fazole v kombinaci zvané "Tři sestry": <strong>kukuřice, fazole a dýně</strong>. Kukuřice sloužila jako opora, fazole dodávala do půdy dusík a dýně pokryla zem, aby se odpařovalo méně vody.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-side">
+                        <img src="assets/beans_plant_1775802120910.png" alt="Fazol obecný" class="featured-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 4: Čočka jedlá -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/lentils_plant_1775802132482.png')"></div>
+                <div class="slide-content split-layout">
+                    <div class="info-side">
+                        <h2 class="plant-title">Čočka jedlá <span class="latin-name">(Lens culinaris)</span></h2>
+                        <div class="badges">
+                            <span class="badge">Bylina</span>
+                            <span class="badge">Jednoletá</span>
+                        </div>
+                        
+                        <div class="glass-panel details-panel">
+                            <ul class="data-list">
+                                <li><strong>Výška:</strong> Velmi nízká, jemná rostlinka (15–50 cm). Bohatě větvená se zpeřenými lístky zakončenými úponkem.</li>
+                                <li><strong>Výskyt (prostředí):</strong> Původ z Blízkého východu. Miluje teplo, je velmi odolná proti suchu ("suchomilná"). Nedaří se jí ve vlhku a těžkých půdách, lépe kamenité a lehké půdy.</li>
+                                <li><strong>Květy:</strong> Velmi drobné, bledě modré až fialové, kvetou od června do srpna (léto).</li>
+                                <li><strong>Plod:</strong> Drobný, široce kosočtverečný plochý lusk (obsahuje obvykle 1-2 plochá semena).</li>
+                            </ul>
+                            
+                            <div class="interactive-zones">
+                                <div class="flip-card notebook-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-green">Zápis do sešitu: Využití</div>
+                                        <div class="flip-card-back">
+                                            <strong>Důležitá luštěnina</strong><br>
+                                            Tvoří ji z cca 25 % čisté bílkoviny! Je extrémně bohatá na <strong>železo a kyselinu listovou</strong>. Snadno stabilizuje hladinu cukru v krvi a je snadněji stravitelná než fazole.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flip-card fun-fact-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-gold">Zajímavost</div>
+                                        <div class="flip-card-back">
+                                            Čočka je jednou z vůbec <strong>prvních pěstovaných plodin na světě</strong>. Archeologové nalezli čočku v jeskyni poblíž starověké hrobky, jejíž nalezené vzorky jsou staré až 8000 let!
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-side">
+                        <img src="assets/lentils_plant_1775802132482.png" alt="Čočka jedlá" class="featured-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 5: Sója luštinatá -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/soy_plant_1775802147538.png')"></div>
+                <div class="slide-content split-layout reversed">
+                    <div class="info-side">
+                        <h2 class="plant-title">Sója luštinatá <span class="latin-name">(Glycine max)</span></h2>
+                        <div class="badges">
+                            <span class="badge">Bylina</span>
+                            <span class="badge">Jednoletá</span>
+                        </div>
+                        
+                        <div class="glass-panel details-panel">
+                            <ul class="data-list">
+                                <li><strong>Výška:</strong> 20–200 cm (Zemědělsky pěstované odrůdy mají obvykle kolem 1 metru). Celá rostlina je nápadně drsně chlupatá.</li>
+                                <li><strong>Výskyt (prostředí):</strong> Teplomilná rostlina původem z východní Asie. Potřebuje dostatek letních srážek, hlubší prohřívanou půdu. Náročnější na zálivku z počátku růstu.</li>
+                                <li><strong>Květy:</strong> Droboučké, nenápadné bílé, růžové či fialové květy utopené v paždí listů. Kvetou v létě.</li>
+                                <li><strong>Plod:</strong> Chlupatý převislý lusk v trsech (skrývá 1–4 kuličky semen nejčastěji žluté barvy, ale varianty mohou být i černé nebo zelené).</li>
+                            </ul>
+                            
+                            <div class="interactive-zones">
+                                <div class="flip-card notebook-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-green">Zápis do sešitu: Využití</div>
+                                        <div class="flip-card-back">
+                                            <strong>Dvojkomodita: Olejnina i Luštěnina</strong><br>
+                                            Má zdaleka nejvyšší podíl bílkovin (cca 40 %) s kompletním aminokyselinovým profilem, plus zhruba 20 % olejů. Vyrábí se z ní Tofu, tempeh, mléko i sójový olej.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flip-card fun-fact-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front card-gold">Zajímavost</div>
+                                        <div class="flip-card-back">
+                                            Je to <strong>celosvětově nejrozšířenější pěstovaná luštěnina</strong> a velmi kontroverzní plodina. Více jak 80 % světové produkce se buď použije jako levné krmivo pro zvířata, nebo zpracuje průmyslově.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image-side">
+                        <img src="assets/soy_plant_1775802147538.png" alt="Sója luštinatá" class="featured-image">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Mapa výskytu (Závěr) -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/world_map.png')"></div>
+                <div class="slide-content intro-slide">
+                    <h2 class="plant-title" style="text-align: center; margin-bottom: 20px;">Původ rostlin ve světě</h2>
+                    <div class="glass-panel main-panel map-panel" style="position: relative; padding: 20px;">
+                        <img src="assets/world_map.png" alt="Mapa původu" style="width: 100%; border-radius: 12px; display: block;">
+                        
+                        <!-- Markers -->
+                        <div class="map-marker" style="top: 55%; left: 25%;" title="Fazol obecný">
+                            <span class="marker-pulse"></span>
+                            <div class="marker-label">Fazol<br><small style="color: var(--accent);">Stř./Jižní Amerika</small></div>
+                        </div>
+                        <div class="map-marker" style="top: 38%; left: 52%;" title="Hrách setý">
+                            <span class="marker-pulse"></span>
+                            <div class="marker-label">Hrách<br><small style="color: var(--accent);">Evropa / Středomoří</small></div>
+                        </div>
+                        <div class="map-marker" style="top: 45%; left: 60%;" title="Čočka jedlá">
+                            <span class="marker-pulse"></span>
+                            <div class="marker-label">Čočka<br><small style="color: var(--accent);">Blízký východ</small></div>
+                        </div>
+                        <div class="map-marker" style="top: 42%; left: 78%;" title="Sója luštinatá">
+                            <span class="marker-pulse"></span>
+                            <div class="marker-label">Sója<br><small style="color: var(--accent);">Východní Asie</small></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Takeaway (Závěr) -->
+            <section class="slide">
+                <div class="slide-background blur-bg" style="background-image: url('assets/fabaceae_intro_1775802088900.png')"></div>
+                <div class="slide-content intro-slide" style="justify-content: center; text-align: center;">
+                    <h2 class="plant-title" style="font-size: 4rem; color: var(--gold); margin-bottom: 30px;">Co si odnést?</h2>
+                    <div class="glass-panel main-panel" style="max-width: 900px; margin: 0 auto; padding: 40px;">
+                        <ul style="list-style: none; text-align: left; font-size: 1.3rem; padding: 0;">
+                            <li style="margin-bottom: 30px; display: flex; gap: 15px;">
+                                <span style="font-size: 2rem;">🌱</span> 
+                                <div><strong>Zázrak v hlíně: </strong>Nepotřebují tuny drahých hnojiv, protože si pomocí hlízkových bakterií stahují dusík z atmosféry. Půdu nevysávají, naopak jí pomáhají.</div>
+                            </li>
+                            <li style="margin-bottom: 30px; display: flex; gap: 15px;">
+                                <span style="font-size: 2rem;">🥩</span> 
+                                <div><strong>Maso rostlinné říše: </strong>Luštěniny tvoří jeden z nejsilnějších přírodních zdrojů bílkovin, proto představují nepostradatelný základ výživy i perfektní alternativu pro zdravý životní styl.</div>
+                            </li>
+                            <li style="display: flex; gap: 15px;">
+                                <span style="font-size: 2rem;">🌍</span> 
+                                <div><strong>Budoucnost Země: </strong>Díky své nenáročnosti dokážou zasytit celou planetu. Jejich pěstování je extrémně udržitelné a dává tak klíč naší zdravé budoucnosti.</div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
